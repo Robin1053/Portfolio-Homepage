@@ -29,8 +29,8 @@
     "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.3.1",
     "@mui/material-nextjs": "^9.6.0",
-    "@robineb/mui-utility": "^2.2.0",
-    "next": "^16.5.1",
+    "@robineb/mui-utility": "^2.2.1",
+    "next": "^16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -40,7 +40,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
-    "eslint-config-next": "^16.5.1",
+    "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4",
     "typescript": "~6.0.3"
   },
